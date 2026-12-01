@@ -1,0 +1,4 @@
+vendor/
+config/smtp.local.php
+.DS_Store
+/config/mail_secrets.php
